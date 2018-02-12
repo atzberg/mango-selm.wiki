@@ -1,4 +1,4 @@
-![mango selm anchor](https://github.com/atzberg/mango-selm/blob/master/images/docs/mangoAnchor.png= 250x)
+![mango selm anchor](https://github.com/atzberg/mango-selm/blob/master/images/docs/mangoAnchor.png {:height="36px" width="36px"})
 
 Welcome to the mango-selm wiki!
 
