@@ -1,4 +1,4 @@
-# Mango-Selm: Fluctuating Hydrodynamics and Fluid-Structure Interactions 
+### Mango-Selm: Fluctuating Hydrodynamics and Fluid-Structure Interactions 
 Graphical User Interface in Java (MANGO) and LAMMPS simulation codes in C++ (SELM) <br>
 
 <img src="https://github.com/atzberg/mango-selm/blob/master/images/docs/mango_selm_software.jpg" width="80%">
