@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/atzberg/mango-selm/blob/master/images/docs/mango_selm_software.jpg" width="100%">
+<img src="https://github.com/atzberg/mango-selm/blob/master/images/docs/mango_selm_software.png" width="100%"> 
 </p>
 
 ### Mango-Selm: Fluctuating Hydrodynamics and Fluid-Structure Interactions 
